@@ -1,0 +1,143 @@
+{
+  "id": "avara",
+  "name": "Avara",
+  "family": "Avara",
+  "files": [
+    {
+      "weight": 900,
+      "style": "normal",
+      "format": "otf",
+      "uri": "https://arweave.net/u4n1ITh9ZWbhX-dI6Je553aeXLiY0VSwsMhZ8Pu1LQo",
+      "txId": "u4n1ITh9ZWbhX-dI6Je553aeXLiY0VSwsMhZ8Pu1LQo",
+      "fileName": "Avara-Black.otf"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "otf",
+      "uri": "https://arweave.net/pK0LBYF6EyMOqH7ISY_EAxeXeDK8wJv2dndUZj8mhmU",
+      "txId": "pK0LBYF6EyMOqH7ISY_EAxeXeDK8wJv2dndUZj8mhmU",
+      "fileName": "Avara-Bold.otf"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "format": "otf",
+      "uri": "https://arweave.net/xF9MMIbnAiWBlE_iCPXLRjS_17MRkDLEVeRSFD0oTLk",
+      "txId": "xF9MMIbnAiWBlE_iCPXLRjS_17MRkDLEVeRSFD0oTLk",
+      "fileName": "Avara-BoldItalic.otf"
+    },
+    {
+      "weight": 900,
+      "style": "normal",
+      "format": "ttf",
+      "uri": "https://arweave.net/5za3NtWomtjda7I2xWJAhU19dJizR6NClCgTQCQh-gQ",
+      "txId": "5za3NtWomtjda7I2xWJAhU19dJizR6NClCgTQCQh-gQ",
+      "fileName": "Avara-Black.ttf"
+    },
+    {
+      "weight": 900,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/yc8ko6PkcKJjIgH6j_-UZnhPTZqE2YgOxuTXsGZ8pOk",
+      "txId": "yc8ko6PkcKJjIgH6j_-UZnhPTZqE2YgOxuTXsGZ8pOk",
+      "fileName": "Avara-Black.woff"
+    },
+    {
+      "weight": 900,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/ulhVgRr6hKwIzHIuvsvxyxbXSPgHjwCOlHI87pjivVQ",
+      "txId": "ulhVgRr6hKwIzHIuvsvxyxbXSPgHjwCOlHI87pjivVQ",
+      "fileName": "Avara-Black.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "ttf",
+      "uri": "https://arweave.net/fZ7eDNcx1gph3IJNIzE7WxA1zLIknuC1Ruk0z2MamG4",
+      "txId": "fZ7eDNcx1gph3IJNIzE7WxA1zLIknuC1Ruk0z2MamG4",
+      "fileName": "Avara-Bold.ttf"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/qty5_FAlV_a12GnoKrzpGF8UtAreLTJSgA-9HelMBM4",
+      "txId": "qty5_FAlV_a12GnoKrzpGF8UtAreLTJSgA-9HelMBM4",
+      "fileName": "Avara-Bold.woff"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/Po_hOuyOPbAxCPlff91gJRIeic8-TlFt6vwU__yZRRg",
+      "txId": "Po_hOuyOPbAxCPlff91gJRIeic8-TlFt6vwU__yZRRg",
+      "fileName": "Avara-Bold.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "format": "ttf",
+      "uri": "https://arweave.net/mTmh7j0dt3TF3C03iKMjpCrqVdoRtV0sa5gD8vxK9T4",
+      "txId": "mTmh7j0dt3TF3C03iKMjpCrqVdoRtV0sa5gD8vxK9T4",
+      "fileName": "Avara-BoldItalic.ttf"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "format": "woff",
+      "uri": "https://arweave.net/qX0L3vK8HxP5f86sOwzHrofgWkniPjCCoAR9vOIgHkA",
+      "txId": "qX0L3vK8HxP5f86sOwzHrofgWkniPjCCoAR9vOIgHkA",
+      "fileName": "Avara-BoldItalic.woff"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "format": "woff2",
+      "uri": "https://arweave.net/abBlH-8fdh34OaBuP_QXiOhSKpqyWGrcNBFwBZavf2c",
+      "txId": "abBlH-8fdh34OaBuP_QXiOhSKpqyWGrcNBFwBZavf2c",
+      "fileName": "Avara-BoldItalic.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "normal",
+      "format": "ttf",
+      "uri": "https://arweave.net/hMIcRZz_2ER-XeT0F_AfMEcKrjVsS3skBF3KfE49IKE",
+      "txId": "hMIcRZz_2ER-XeT0F_AfMEcKrjVsS3skBF3KfE49IKE",
+      "fileName": "avara.ttf"
+    },
+    {
+      "weight": 400,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/j1dMPxKysZjQoL_cWCYLBpYuJGXHrW52CliJcw_VPwA",
+      "txId": "j1dMPxKysZjQoL_cWCYLBpYuJGXHrW52CliJcw_VPwA",
+      "fileName": "avara.woff"
+    },
+    {
+      "weight": 400,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/Ec-pQOqMjpZmmE5oGAc6O59245ArBuv0GwmjZTmuUTs",
+      "txId": "Ec-pQOqMjpZmmE5oGAc6O59245ArBuv0GwmjZTmuUTs",
+      "fileName": "avara.woff2"
+    }
+  ],
+  "weights": [
+    400,
+    700,
+    900
+  ],
+  "styles": [
+    "normal",
+    "italic"
+  ],
+  "bundleUri": "https://arweave.net/oEnyCFx10XyIXwIS7DnK3RHwL3SFwkYnEFEjgMo6Fiw",
+  "bundleTxId": "oEnyCFx10XyIXwIS7DnK3RHwL3SFwkYnEFEjgMo6Fiw",
+  "license": "OFL",
+  "tags": [],
+  "uiSizeMult": 1.0,
+  "uploadedAt": "2025-11-05T00:35:01.075Z",
+  "indexedAt": "2025-11-05T00:35:01.076Z"
+}

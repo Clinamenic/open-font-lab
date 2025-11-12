@@ -1,0 +1,105 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-11-05T01:08:28.592Z",
+  "totalFonts": 6,
+  "fonts": [
+    {
+      "id": "avara",
+      "name": "Avara",
+      "family": "Avara",
+      "weights": [
+        400,
+        700,
+        900
+      ],
+      "styles": [
+        "normal",
+        "italic"
+      ],
+      "tags": [],
+      "uploadedAt": "2025-11-05T00:35:01.075Z",
+      "indexedAt": "2025-11-05T00:35:01.076Z"
+    },
+    {
+      "id": "barber-v2-0-1",
+      "name": "Barber Complete",
+      "family": "Barber Complete",
+      "weights": [
+        400,
+        700
+      ],
+      "styles": [
+        "normal"
+      ],
+      "tags": ["test"],
+      "uploadedAt": "2025-11-05T01:05:28.908Z",
+      "indexedAt": "2025-11-05T01:05:28.909Z"
+    },
+    {
+      "id": "danhda-v2-0-1",
+      "name": "DanhDa",
+      "family": "DanhDa",
+      "weights": [
+        700
+      ],
+      "styles": [
+        "normal"
+      ],
+      "tags": [],
+      "uploadedAt": "2025-11-05T01:05:47.057Z",
+      "indexedAt": "2025-11-05T01:05:47.058Z"
+    },
+    {
+      "id": "finesse-v2-0",
+      "name": "Finesse Flair",
+      "family": "Finesse Flair",
+      "weights": [
+        400
+      ],
+      "styles": [
+        "normal",
+        "italic"
+      ],
+      "tags": [],
+      "uploadedAt": "2025-11-05T01:07:24.901Z",
+      "indexedAt": "2025-11-05T01:07:24.906Z"
+    },
+    {
+      "id": "patriot-v1-0-1",
+      "name": "Patriot",
+      "family": "Patriot",
+      "weights": [
+        300,
+        400,
+        500,
+        700,
+        800,
+        900
+      ],
+      "styles": [
+        "normal"
+      ],
+      "tags": [],
+      "uploadedAt": "2025-11-05T01:08:28.586Z",
+      "indexedAt": "2025-11-05T01:08:28.591Z"
+    },
+    {
+      "id": "westgate-v2-0-1",
+      "name": "Westgate",
+      "family": "Westgate",
+      "weights": [
+        100,
+        300,
+        400,
+        600,
+        700
+      ],
+      "styles": [
+        "normal"
+      ],
+      "tags": [],
+      "uploadedAt": "2025-11-05T01:06:42.635Z",
+      "indexedAt": "2025-11-05T01:06:42.636Z"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "danhda-v2-0-1",
+  "name": "DanhDa",
+  "family": "DanhDa",
+  "files": [
+    {
+      "weight": 100,
+      "style": "normal",
+      "format": "otf",
+      "uri": "https://arweave.net/I43pvoeGlhVJvpKN1rQKuLtKwYh4J18LX2pN7YonLrU",
+      "txId": "I43pvoeGlhVJvpKN1rQKuLtKwYh4J18LX2pN7YonLrU",
+      "fileName": "DanhDa-Bold.otf",
+      "weightName": "Regular",
+      "displayName": "Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 100,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/3Y0UvnJ3K2n-SsTrqOTWCuWQKT8YF9q_LlZ0iUSSXxE",
+      "txId": "3Y0UvnJ3K2n-SsTrqOTWCuWQKT8YF9q_LlZ0iUSSXxE",
+      "fileName": "DanhDa-Bold.woff",
+      "weightName": "Regular",
+      "displayName": "Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 100,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/2WHGmfjaPKyh_QpcSAKqJ_7aMznJxoqYw14wFgXA9LU",
+      "txId": "2WHGmfjaPKyh_QpcSAKqJ_7aMznJxoqYw14wFgXA9LU",
+      "fileName": "DanhDa-Bold.woff2",
+      "displayName": "Bold",
+      "metadataSource": "filename"
+    }
+  ],
+  "weights": [
+    700
+  ],
+  "styles": [
+    "normal"
+  ],
+  "bundleUri": "https://arweave.net/1PbkyAO4D5go-nCQ6ZlYpbvo6YFvmMazf3XT1EqVlvg",
+  "bundleTxId": "1PbkyAO4D5go-nCQ6ZlYpbvo6YFvmMazf3XT1EqVlvg",
+  "license": "OFL",
+  "tags": [],
+  "uiSizeMult": 1.6,
+  "uploadedAt": "2025-11-05T01:05:47.057Z",
+  "indexedAt": "2025-11-05T01:05:47.058Z"
+}

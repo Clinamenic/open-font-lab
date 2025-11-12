@@ -1,0 +1,181 @@
+{
+  "id": "barber-v2-0-1",
+  "name": "Barber Complete",
+  "family": "Barber Complete",
+  "files": [
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "otf",
+      "uri": "https://arweave.net/jp-4MFkHofvVh6ebCr_HUnCyYvrDAYqd-fX6JYS4I80",
+      "txId": "jp-4MFkHofvVh6ebCr_HUnCyYvrDAYqd-fX6JYS4I80",
+      "fileName": "Barber-Complete.otf",
+      "weightName": "Regular",
+      "displayName": "Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/CnBg0oPz0OKdMfPvj31PfJSg89wJQKKnhCg4f01SO7c",
+      "txId": "CnBg0oPz0OKdMfPvj31PfJSg89wJQKKnhCg4f01SO7c",
+      "fileName": "Barber-Complete.woff",
+      "weightName": "Regular",
+      "displayName": "Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 400,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/NLX_oQiXK2sHOScIIrqYf0AMt5Kd-2O8m-PD0AwBs54",
+      "txId": "NLX_oQiXK2sHOScIIrqYf0AMt5Kd-2O8m-PD0AwBs54",
+      "fileName": "Barber-Complete.woff2",
+      "displayName": "Regular",
+      "metadataSource": "filename"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "otf",
+      "uri": "https://arweave.net/Vbz9_vXs1lLc2hd41C6nNgeLjWvexC-UJe2oiYlPD4g",
+      "txId": "Vbz9_vXs1lLc2hd41C6nNgeLjWvexC-UJe2oiYlPD4g",
+      "fileName": "Barber-Fill.otf",
+      "weightName": "Regular",
+      "displayName": "Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/KsnH9yS02i8Ox6KptDzQpYg1c6bF5jx15KXAix94FZE",
+      "txId": "KsnH9yS02i8Ox6KptDzQpYg1c6bF5jx15KXAix94FZE",
+      "fileName": "Barber-Fill.woff",
+      "weightName": "Regular",
+      "displayName": "Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 400,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/E5nTphRO8k1oLUt7W04RHbapKRP6iHyXlfWunxSrpO8",
+      "txId": "E5nTphRO8k1oLUt7W04RHbapKRP6iHyXlfWunxSrpO8",
+      "fileName": "Barber-Fill.woff2",
+      "displayName": "Regular",
+      "metadataSource": "filename"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "otf",
+      "uri": "https://arweave.net/YXuABpzsSiXrk-4VP8uXxa87UP4lbB5EzxMuRwSl2AQ",
+      "txId": "YXuABpzsSiXrk-4VP8uXxa87UP4lbB5EzxMuRwSl2AQ",
+      "fileName": "Barber-Outline.otf",
+      "weightName": "Regular",
+      "displayName": "Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/LLK5j2n7CL2C8X-Fet-LOrBoZ0PHLAHN1VAF3uu36PM",
+      "txId": "LLK5j2n7CL2C8X-Fet-LOrBoZ0PHLAHN1VAF3uu36PM",
+      "fileName": "Barber-Outline.woff",
+      "weightName": "Regular",
+      "displayName": "Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 400,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/GadXIeQ7QFmQuOASlkS_rRtX60emHoczFeq4NOFsD-Y",
+      "txId": "GadXIeQ7QFmQuOASlkS_rRtX60emHoczFeq4NOFsD-Y",
+      "fileName": "Barber-Outline.woff2",
+      "displayName": "Regular",
+      "metadataSource": "filename"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "otf",
+      "uri": "https://arweave.net/0Pa9s7VkKGWHkXpZsoTBDODKxffFTyt9n5iwkRpYT2I",
+      "txId": "0Pa9s7VkKGWHkXpZsoTBDODKxffFTyt9n5iwkRpYT2I",
+      "fileName": "Barber-Right.otf",
+      "weightName": "Regular",
+      "displayName": "Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/YwGqJmA4Zl78s_TlpzfCVa9RJUcThEiYbgoBZMB_GmA",
+      "txId": "YwGqJmA4Zl78s_TlpzfCVa9RJUcThEiYbgoBZMB_GmA",
+      "fileName": "Barber-Right.woff",
+      "weightName": "Regular",
+      "displayName": "Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 400,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/vxl_XTSH1ceh3c-Ur-hqXAFutln31GehIyaq2URFibQ",
+      "txId": "vxl_XTSH1ceh3c-Ur-hqXAFutln31GehIyaq2URFibQ",
+      "fileName": "Barber-Right.woff2",
+      "displayName": "Regular",
+      "metadataSource": "filename"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "otf",
+      "uri": "https://arweave.net/bHQCsuhen7xxMzGaxSVl6Uu3-pCqPMi73JD42eY3hIc",
+      "txId": "bHQCsuhen7xxMzGaxSVl6Uu3-pCqPMi73JD42eY3hIc",
+      "fileName": "Barber-Shadow.otf",
+      "weightName": "Regular",
+      "displayName": "Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/EPM7lCzkoSIvPpZbPwdQZl8VdqUbPixpQZerVVTaq9Q",
+      "txId": "EPM7lCzkoSIvPpZbPwdQZl8VdqUbPixpQZerVVTaq9Q",
+      "fileName": "Barber-Shadow.woff",
+      "weightName": "Regular",
+      "displayName": "Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 400,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/ncbQISWn7PGOnqHELyQaruwbg4NPh5XC4bmwDciCdpg",
+      "txId": "ncbQISWn7PGOnqHELyQaruwbg4NPh5XC4bmwDciCdpg",
+      "fileName": "Barber-Shadow.woff2",
+      "displayName": "Regular",
+      "metadataSource": "filename"
+    }
+  ],
+  "weights": [
+    400,
+    700
+  ],
+  "styles": [
+    "normal"
+  ],
+  "bundleUri": "https://arweave.net/4KoEav2eDKLYP6_AhM6hAjoGbR1arE3sVDfOqIJUCVQ",
+  "bundleTxId": "4KoEav2eDKLYP6_AhM6hAjoGbR1arE3sVDfOqIJUCVQ",
+  "license": "OFL",
+  "tags": ["test","test2", "ui"],
+  "uiSizeMult": 0.7,
+  "uploadedAt": "2025-11-05T01:05:28.908Z",
+  "indexedAt": "2025-11-05T01:05:28.909Z"
+}

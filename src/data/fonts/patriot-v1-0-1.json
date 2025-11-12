@@ -1,0 +1,249 @@
+{
+  "id": "patriot-v1-0-1",
+  "name": "Patriot",
+  "family": "Patriot",
+  "files": [
+    {
+      "weight": 900,
+      "style": "normal",
+      "format": "otf",
+      "uri": "https://arweave.net/KPU9hQTrqN-dJ3lnGvJPkLlL3S4CcUjC3bJrRg59Vm4",
+      "txId": "KPU9hQTrqN-dJ3lnGvJPkLlL3S4CcUjC3bJrRg59Vm4",
+      "fileName": "Patriot-Black.otf",
+      "weightName": "Regular",
+      "displayName": "Black",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 900,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/wsu7DEbjGmd2XU1u2qbx1CGYGCk2rWLc67vH0l9B43s",
+      "txId": "wsu7DEbjGmd2XU1u2qbx1CGYGCk2rWLc67vH0l9B43s",
+      "fileName": "Patriot-Black.woff",
+      "weightName": "Regular",
+      "displayName": "Black",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 900,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/Q86yo3swWi0QyF31ZmbpSO0Eacs63DFxeBH89SJT71g",
+      "txId": "Q86yo3swWi0QyF31ZmbpSO0Eacs63DFxeBH89SJT71g",
+      "fileName": "Patriot-Black.woff2",
+      "displayName": "Black",
+      "metadataSource": "filename"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "otf",
+      "uri": "https://arweave.net/d5hgc4Dy_XTg42e7lJG5_5mlf2qdDsnTZEjcIWetMjI",
+      "txId": "d5hgc4Dy_XTg42e7lJG5_5mlf2qdDsnTZEjcIWetMjI",
+      "fileName": "Patriot-Bold.otf",
+      "weightName": "Regular",
+      "displayName": "Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/Ji-VYHkUEBjggHhSUbirGreIw5D47Ms-ZAurm7E1OE4",
+      "txId": "Ji-VYHkUEBjggHhSUbirGreIw5D47Ms-ZAurm7E1OE4",
+      "fileName": "Patriot-Bold.woff",
+      "weightName": "Regular",
+      "displayName": "Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/2qzIvveK-ODW8oPIrZKIT9b2hD59ryEETf416QukKCw",
+      "txId": "2qzIvveK-ODW8oPIrZKIT9b2hD59ryEETf416QukKCw",
+      "fileName": "Patriot-Bold.woff2",
+      "displayName": "Bold",
+      "metadataSource": "filename"
+    },
+    {
+      "weight": 300,
+      "style": "normal",
+      "format": "otf",
+      "uri": "https://arweave.net/1CZ0DUYLISCSIK7g2V9-yAnzar31rZGFvwXDet8WGlc",
+      "txId": "1CZ0DUYLISCSIK7g2V9-yAnzar31rZGFvwXDet8WGlc",
+      "fileName": "Patriot-Light.otf",
+      "weightName": "Regular",
+      "displayName": "Light",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 300,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/S_L1MjgjLAbnQI7UXgGIa0UTM0jeCMtjVI383r235E0",
+      "txId": "S_L1MjgjLAbnQI7UXgGIa0UTM0jeCMtjVI383r235E0",
+      "fileName": "Patriot-Light.woff",
+      "weightName": "Regular",
+      "displayName": "Light",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 300,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/e7_KF9RMJgEd9CxrpVr2Qv6xXcjwYEoEmaikJEmQARA",
+      "txId": "e7_KF9RMJgEd9CxrpVr2Qv6xXcjwYEoEmaikJEmQARA",
+      "fileName": "Patriot-Light.woff2",
+      "displayName": "Light",
+      "metadataSource": "filename"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "format": "otf",
+      "uri": "https://arweave.net/fuRIUVMqR1ANfDqxcOpSeLDvuBPEMv7WqY9cEtyJcVw",
+      "txId": "fuRIUVMqR1ANfDqxcOpSeLDvuBPEMv7WqY9cEtyJcVw",
+      "fileName": "Patriot-Medium.otf",
+      "weightName": "Regular",
+      "displayName": "Medium",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/zYVxPZQMIF0gmtThPUuS2ZxvzQvU6MKzxIozqCga0I8",
+      "txId": "zYVxPZQMIF0gmtThPUuS2ZxvzQvU6MKzxIozqCga0I8",
+      "fileName": "Patriot-Medium.woff",
+      "weightName": "Regular",
+      "displayName": "Medium",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/0KFvRu3vXEqWCR7qrKOoGQMdJNgQrE48bHR0BTeH8KU",
+      "txId": "0KFvRu3vXEqWCR7qrKOoGQMdJNgQrE48bHR0BTeH8KU",
+      "fileName": "Patriot-Medium.woff2",
+      "displayName": "Medium",
+      "metadataSource": "filename"
+    },
+    {
+      "weight": 400,
+      "style": "normal",
+      "format": "otf",
+      "uri": "https://arweave.net/GssZiY0zWt3uwa8Dsuco3_NBDR0WO_1Eoys-DTg8Jaw",
+      "txId": "GssZiY0zWt3uwa8Dsuco3_NBDR0WO_1Eoys-DTg8Jaw",
+      "fileName": "Patriot-Normal.otf",
+      "weightName": "Regular",
+      "displayName": "Regular",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 400,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/HKUKTM0M7NHXW58g_n2dAV1Gv0EtrIK-9DCX7Bz2lJ4",
+      "txId": "HKUKTM0M7NHXW58g_n2dAV1Gv0EtrIK-9DCX7Bz2lJ4",
+      "fileName": "Patriot-Normal.woff",
+      "weightName": "Regular",
+      "displayName": "Regular",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 400,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/2UTCgG1qEFoSaUi2dCJopoMKk8Hztr1Z4gLP6BRM4BY",
+      "txId": "2UTCgG1qEFoSaUi2dCJopoMKk8Hztr1Z4gLP6BRM4BY",
+      "fileName": "Patriot-Normal.woff2",
+      "displayName": "Regular",
+      "metadataSource": "filename"
+    },
+    {
+      "weight": 400,
+      "style": "normal",
+      "format": "otf",
+      "uri": "https://arweave.net/xi3HYJQOX1Ixhvd4u1cxDdlzDzUzeACdC4lKOItcKaw",
+      "txId": "xi3HYJQOX1Ixhvd4u1cxDdlzDzUzeACdC4lKOItcKaw",
+      "fileName": "Patriot-Regular.otf",
+      "weightName": "Regular",
+      "displayName": "Regular",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 400,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/9P2hZ8jSr-J1XRpzhro931Q_AagBXk6f9L2qKEVsh8A",
+      "txId": "9P2hZ8jSr-J1XRpzhro931Q_AagBXk6f9L2qKEVsh8A",
+      "fileName": "Patriot-Regular.woff",
+      "weightName": "Regular",
+      "displayName": "Regular",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 400,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/Kd1FwHtyNc5JQxGVmvq8ZxaEEekT9zzC4sVo9kOk4uE",
+      "txId": "Kd1FwHtyNc5JQxGVmvq8ZxaEEekT9zzC4sVo9kOk4uE",
+      "fileName": "Patriot-Regular.woff2",
+      "displayName": "Regular",
+      "metadataSource": "filename"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "format": "otf",
+      "uri": "https://arweave.net/F864Ak2Lzl1sZz1rtHK7D8wLbiVnH3Cewioh4xGvXRQ",
+      "txId": "F864Ak2Lzl1sZz1rtHK7D8wLbiVnH3Cewioh4xGvXRQ",
+      "fileName": "Patriot-UltraBold.otf",
+      "weightName": "Regular",
+      "displayName": "Extra Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "format": "woff",
+      "uri": "https://arweave.net/VCS2wVnTAYX1NWM2-kcYaBiFwB1HxdBOQherOiTpw_g",
+      "txId": "VCS2wVnTAYX1NWM2-kcYaBiFwB1HxdBOQherOiTpw_g",
+      "fileName": "Patriot-UltraBold.woff",
+      "weightName": "Regular",
+      "displayName": "Extra Bold",
+      "metadataSource": "file"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "format": "woff2",
+      "uri": "https://arweave.net/00Wxb0SfKvAchHz_KcdPi1_KcUnYwXHRsXWSCfXpWkk",
+      "txId": "00Wxb0SfKvAchHz_KcdPi1_KcUnYwXHRsXWSCfXpWkk",
+      "fileName": "Patriot-UltraBold.woff2",
+      "displayName": "Bold",
+      "metadataSource": "filename"
+    }
+  ],
+  "weights": [
+    300,
+    400,
+    500,
+    700,
+    800,
+    900
+  ],
+  "styles": [
+    "normal"
+  ],
+  "bundleUri": "https://arweave.net/Kauxb-NOv55SRrUewY3DgZBvBztZ2_X0kCo1ydA8A1U",
+  "bundleTxId": "Kauxb-NOv55SRrUewY3DgZBvBztZ2_X0kCo1ydA8A1U",
+  "license": "OFL",
+  "tags": [],
+  "uiSizeMult": 1.0,
+  "uploadedAt": "2025-11-05T01:08:28.586Z",
+  "indexedAt": "2025-11-05T01:08:28.591Z"
+}
