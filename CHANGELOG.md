@@ -7,38 +7,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## 0.2.0 - 2025-01-26
+## 0.1.0 - 2025-01-11
 
 ### Added
 
-- feat(app): initial implementation of Schemeweave semantic document composer
+- Initial release of Open Font Lab
 - Complete React 18 application with TypeScript and Vite build system
+- Font browser interface with search and filtering capabilities
+- Font preview component with customizable sample text and font size
+- Tag-based filtering system with "any" and "all" modes
+- Modular font data architecture with lightweight manifest and lazy loading
+- Font loader service with caching support
+- CSS snippet generator for easy font integration
+- Support for 6 OFL-licensed fonts (Avara, Barber Complete, DanhDa, Finesse Flair, Patriot, Westgate)
+- Font weight and style normalization utilities
+- Responsive layout with modern CSS architecture
+- Semantic styling approach with design tokens
 - SAWA Framework compliance with proper doap.json and index.html metadata
-- Terminal aesthetic UI with smooth slide-in/out animations
-- Schema-based form generation supporting DOAP and FOAF schemas
-- Real-time document preview with multiple format support (JSON, JSON-LD, XML, Turtle)
-- Export functionality with file dialog and format selection
-- Navigation header for schema and template selection
-- Icon-based toolbar with SVG icons and tooltips
-- Responsive layout with CSS Grid/Flexbox hybrid approach
-- Form validation using react-hook-form and Zod schemas
-- State management with Zustand for global application state
-- Comprehensive CSS styling with semantic approach and design tokens
-- Component architecture with clear separation of concerns
-- Accessibility features including keyboard navigation and screen reader support
+- Font upload and indexing workflow via Arweave
+- Architecture documentation for font index system
 
 ### Technical Details
 
-- Version bump from 0.1.0 to 0.2.0 (refs 59de1ff)
-- Architecture documentation added for initial release
-- Package dependencies updated and synchronized
+- Initial version 0.1.0 (refs 136bd90)
 - Build system configured with Vite and TypeScript
 - Development workflow established with git integration
-
-## 0.1.0 - 2025-01-26
-
-### Added
-
-- Initial project setup and configuration
-- Basic project structure and dependencies
-- SAWA Framework scaffolding and documentation
+- Modular data structure supporting scalable font library growth
