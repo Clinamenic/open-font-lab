@@ -1,22 +1,20 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2025-11-05T01:08:28.592Z",
+  "lastUpdated": "2025-11-12T20:06:52.167Z",
   "totalFonts": 6,
   "fonts": [
     {
       "id": "avara",
       "name": "Avara",
       "family": "Avara",
-      "weights": [
-        400,
-        700,
-        900
+      "variants": [
+        "Regular",
+        "Bold",
+        "Bold Italic",
+        "Black"
       ],
-      "styles": [
-        "normal",
-        "italic"
-      ],
-      "tags": [],
+      "tags": ["testing"],
+      "uiSizeMult": 1,
       "uploadedAt": "2025-11-05T00:35:01.075Z",
       "indexedAt": "2025-11-05T00:35:01.076Z"
     },
@@ -24,14 +22,12 @@
       "id": "barber-v2-0-1",
       "name": "Barber Complete",
       "family": "Barber Complete",
-      "weights": [
-        400,
-        700
+      "variants": [
+        "Regular",
+        "Bold"
       ],
-      "styles": [
-        "normal"
-      ],
-      "tags": ["test"],
+      "tags": [],
+      "uiSizeMult": 0.7,
       "uploadedAt": "2025-11-05T01:05:28.908Z",
       "indexedAt": "2025-11-05T01:05:28.909Z"
     },
@@ -39,13 +35,11 @@
       "id": "danhda-v2-0-1",
       "name": "DanhDa",
       "family": "DanhDa",
-      "weights": [
-        700
-      ],
-      "styles": [
-        "normal"
+      "variants": [
+        "Bold"
       ],
       "tags": [],
+      "uiSizeMult": 1.6,
       "uploadedAt": "2025-11-05T01:05:47.057Z",
       "indexedAt": "2025-11-05T01:05:47.058Z"
     },
@@ -53,14 +47,12 @@
       "id": "finesse-v2-0",
       "name": "Finesse Flair",
       "family": "Finesse Flair",
-      "weights": [
-        400
-      ],
-      "styles": [
-        "normal",
-        "italic"
+      "variants": [
+        "Regular",
+        "Regular Italic"
       ],
       "tags": [],
+      "uiSizeMult": 1.1,
       "uploadedAt": "2025-11-05T01:07:24.901Z",
       "indexedAt": "2025-11-05T01:07:24.906Z"
     },
@@ -68,18 +60,16 @@
       "id": "patriot-v1-0-1",
       "name": "Patriot",
       "family": "Patriot",
-      "weights": [
-        300,
-        400,
-        500,
-        700,
-        800,
-        900
-      ],
-      "styles": [
-        "normal"
+      "variants": [
+        "Light",
+        "Regular",
+        "Medium",
+        "Bold",
+        "Extra Bold",
+        "Black"
       ],
       "tags": [],
+      "uiSizeMult": 1,
       "uploadedAt": "2025-11-05T01:08:28.586Z",
       "indexedAt": "2025-11-05T01:08:28.591Z"
     },
@@ -87,17 +77,15 @@
       "id": "westgate-v2-0-1",
       "name": "Westgate",
       "family": "Westgate",
-      "weights": [
-        100,
-        300,
-        400,
-        600,
-        700
-      ],
-      "styles": [
-        "normal"
+      "variants": [
+        "Thin",
+        "Light",
+        "Regular",
+        "Semi Bold",
+        "Bold"
       ],
       "tags": [],
+      "uiSizeMult": 1.8,
       "uploadedAt": "2025-11-05T01:06:42.635Z",
       "indexedAt": "2025-11-05T01:06:42.636Z"
     }

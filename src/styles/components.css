@@ -89,7 +89,7 @@ background-color: var(--surface-color-light);
 
 .card-title {
   font-size: var(--text-sm);
-  font-family: var(--font-mono) !important;
+  font-family: var(--font-sans) !important;
   font-weight: var(--font-weight-light);
   color: var(--color-text);
   opacity: 0.4;

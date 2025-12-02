@@ -33,7 +33,7 @@ export async function loadFont(fontId: string): Promise<FontRecord> {
     const font = module.default as FontRecord;
 
     // Validate font structure
-    if (!font.id || !font.name || !font.files) {
+    if (!font.id || !font.name || !font.variants || !font.bundle) {
       throw new Error(`Invalid font structure for ${fontId}`);
     }
 

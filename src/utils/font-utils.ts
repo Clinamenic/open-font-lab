@@ -1,4 +1,4 @@
-import type { FontFile } from '../types/font';
+import type { FontFile, BundleFile } from '../types/font';
 
 /**
  * Format priority for web fonts (higher number = better for web)
@@ -36,4 +36,47 @@ export function getBestFormatFiles(files: FontFile[]): FontFile[] {
 
   return Array.from(grouped.values());
 }
+
+/**
+ * Get font files from bundle array
+ * 
+ * Filters bundle files to only include font files and converts them to FontFile format.
+ * 
+ * @param bundleFiles - Array of bundle files
+ * @returns Array of font files
+ */
+export function getFontFilesFromBundle(bundleFiles: BundleFile[]): FontFile[] {
+  return bundleFiles
+    .filter((file) => file.type === 'font')
+    .map((bundleFile) => {
+      if (!bundleFile.weight || !bundleFile.style) {
+        throw new Error('Font bundle file missing weight or style');
+      }
+      return {
+        weight: bundleFile.weight,
+        style: bundleFile.style,
+        format: bundleFile.format || '',
+        uri: bundleFile.uri,
+        txId: bundleFile.txId,
+        fileName: bundleFile.fileName,
+        weightName: bundleFile.weightName,
+        styleName: bundleFile.styleName,
+        displayName: bundleFile.displayName,
+        metadataSource: bundleFile.metadataSource,
+      };
+    });
+}
+
+/**
+ * Get supplemental files from bundle array
+ * 
+ * Filters bundle files to exclude font files, returning only supplemental files.
+ * 
+ * @param bundleFiles - Array of bundle files
+ * @returns Array of supplemental bundle files
+ */
+export function getSupplementalFilesFromBundle(bundleFiles: BundleFile[]): BundleFile[] {
+  return bundleFiles.filter((file) => file.type !== 'font');
+}
+
 

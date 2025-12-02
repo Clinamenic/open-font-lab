@@ -33,8 +33,14 @@ export async function loadFontFile(
  * Load all variants for a font family
  */
 export async function loadFontFamily(font: FontRecord): Promise<void> {
+  // Load all font files from all variants
+  const allFiles: FontFile[] = [];
+  for (const variant of font.variants) {
+    allFiles.push(...variant.files);
+  }
+
   await Promise.all(
-    font.files.map((file) => loadFontFile(file, font.family))
+    allFiles.map((file) => loadFontFile(file, font.family))
   );
 }
 
@@ -46,4 +52,5 @@ export function isFontLoaded(fontFamily: string): boolean {
     (font) => font.family === fontFamily && font.status === 'loaded'
   );
 }
+
 

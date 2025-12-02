@@ -1,10 +1,8 @@
-import React, { useState, useEffect, useMemo, useRef } from 'react';
+import { useState, useEffect, useMemo, useRef } from 'react';
 import type { FontRecord, FontFile } from '../types/font';
 import { loadFontFile } from '../services/font-loader';
 import { generateMultiFileCSSSnippet, copyToClipboard } from '../services/css-generator';
-import { getBestFormatFiles } from '../utils/font-utils';
-import { createDisplayLabel } from '../utils/font-weight-mapper';
-import { displayTag } from '../utils/tag-utils';
+import { getSupplementalFilesFromBundle } from '../utils/font-utils';
 
 interface FontPreviewProps {
   font: FontRecord;
@@ -20,25 +18,40 @@ export function FontPreview({ font, onBack }: FontPreviewProps) {
   const [previewFontFile, setPreviewFontFile] = useState<FontFile | null>(null);
   const previewAreaRef = useRef<HTMLDivElement>(null);
 
-  // Filter to show only best format per weight/style combination
-  const filteredFiles = useMemo(() => {
-    return getBestFormatFiles(font.files);
-  }, [font.files]);
+  // Get variants from font
+  const variants = useMemo(() => {
+    return font.variants;
+  }, [font.variants]);
+
+  // Get supplemental files from bundle
+  const supplementalFiles = useMemo(() => {
+    return getSupplementalFilesFromBundle(font.bundle);
+  }, [font.bundle]);
+
+  // Get license and readme files
+  const licenseFile = useMemo(() => {
+    return supplementalFiles.find((f) => f.type === 'license');
+  }, [supplementalFiles]);
+
+  const readmeFile = useMemo(() => {
+    return supplementalFiles.find((f) => f.type === 'readme');
+  }, [supplementalFiles]);
 
   // Load font files when component mounts or font changes
   useEffect(() => {
     const loadFonts = async () => {
       setLoading(true);
       try {
-        // Load the first (regular) font file by default from filtered files
-        const regularFile = filteredFiles.find(
-          (f) => f.weight === 400 && f.style === 'normal'
-        ) || filteredFiles[0];
+        // Load the first (regular) variant by default
+        const regularVariant = variants.find(
+          (v) => v.weight === 400 && v.style === 'normal'
+        ) || variants[0];
 
-        if (regularFile) {
-          await loadFontFile(regularFile, font.family);
-          setSelectedFiles([regularFile]);
-          setPreviewFontFile(regularFile);
+        if (regularVariant && regularVariant.preferredFile) {
+          const file = regularVariant.preferredFile;
+          await loadFontFile(file, font.family);
+          setSelectedFiles([file]);
+          setPreviewFontFile(file);
         }
       } catch (error) {
         console.error('Failed to load font:', error);
@@ -48,7 +61,7 @@ export function FontPreview({ font, onBack }: FontPreviewProps) {
     };
 
     loadFonts();
-  }, [font, filteredFiles]);
+  }, [font, variants]);
 
   // Load selected font files
   useEffect(() => {
@@ -93,19 +106,11 @@ export function FontPreview({ font, onBack }: FontPreviewProps) {
     }
   }, [loading, previewText]);
 
-  const handlePreviewFontChange = (txId: string) => {
-    const file = filteredFiles.find((f) => f.txId === txId);
-    if (file) {
-      setPreviewFontFile(file);
+  const handlePreviewVariantChange = (variantName: string) => {
+    const variant = variants.find((v) => v.name === variantName);
+    if (variant && variant.preferredFile) {
+      setPreviewFontFile(variant.preferredFile);
     }
-  };
-
-  const getFontStyleLabel = (file: FontFile) => {
-    // Use displayName from metadata if available, otherwise generate it
-    if (file.displayName) {
-      return file.displayName;
-    }
-    return createDisplayLabel(file.weight, file.style);
   };
 
   const toggleFile = (file: FontFile) => {
@@ -129,7 +134,11 @@ export function FontPreview({ font, onBack }: FontPreviewProps) {
   };
 
   const handleDownload = () => {
-    window.open(font.bundleUri, '_blank');
+    // Open first font file or show all bundle files
+    // For now, open the first font file's URI
+    if (variants.length > 0 && variants[0].preferredFile) {
+      window.open(variants[0].preferredFile.uri, '_blank');
+    }
   };
 
   return (
@@ -157,13 +166,13 @@ export function FontPreview({ font, onBack }: FontPreviewProps) {
                 Style
                 <select
                   className="form-select"
-                  value={previewFontFile?.txId || ''}
-                  onChange={(e) => handlePreviewFontChange(e.target.value)}
+                  value={previewFontFile ? variants.find((v) => v.files.some((f) => f.txId === previewFontFile.txId))?.name || '' : ''}
+                  onChange={(e) => handlePreviewVariantChange(e.target.value)}
                   disabled={loading}
                 >
-                  {filteredFiles.map((file) => (
-                    <option key={file.txId} value={file.txId}>
-                      {getFontStyleLabel(file)}
+                  {variants.map((variant) => (
+                    <option key={variant.name} value={variant.name}>
+                      {variant.name}
                     </option>
                   ))}
                 </select>
@@ -203,20 +212,22 @@ export function FontPreview({ font, onBack }: FontPreviewProps) {
           <div className="section">
             <h2 className="section-title">Select Font Files</h2>
             <div className="grid-auto-fill-sm">
-              {filteredFiles.map((file) => {
-                const isSelected = selectedFiles.some((f) => f.txId === file.txId);
-                return (
-                  <button
-                    key={file.txId}
-                    className={`file-button ${isSelected ? 'file-button--selected' : ''}`}
-                    onClick={() => toggleFile(file)}
-                  >
-                    <span className="file-button-weight">{file.weight}</span>
-                    <span className="file-button-style">{file.style}</span>
-                    <span className="file-button-format">{file.format}</span>
-                  </button>
-                );
-              })}
+              {variants.flatMap((variant) =>
+                variant.files.map((file) => {
+                  const isSelected = selectedFiles.some((f) => f.txId === file.txId);
+                  return (
+                    <button
+                      key={file.txId}
+                      className={`file-button ${isSelected ? 'file-button--selected' : ''}`}
+                      onClick={() => toggleFile(file)}
+                    >
+                      <span className="file-button-weight">{file.weight}</span>
+                      <span className="file-button-style">{file.style}</span>
+                      <span className="file-button-format">{file.format}</span>
+                    </button>
+                  );
+                })
+              )}
             </div>
           </div>
         </div>
@@ -246,22 +257,32 @@ export function FontPreview({ font, onBack }: FontPreviewProps) {
               <dt>Family</dt>
               <dd>{font.family}</dd>
               <dt>Weights</dt>
-              <dd>{font.weights.join(', ')}</dd>
-              <dt>Styles</dt>
-              <dd>{font.styles.join(', ')}</dd>
+              <dd>
+                {Array.from(new Set(variants.map((v) => v.weight)))
+                  .sort((a, b) => a - b)
+                  .join(', ')}
+              </dd>
+              <dt>Variants</dt>
+              <dd>{variants.map((v) => v.name).join(', ')}</dd>
               <dt>License</dt>
               <dd>{font.license}</dd>
-              {font.tags && font.tags.length > 0 && (
+              {licenseFile && (
                 <>
-                  <dt>Tags</dt>
+                  <dt>License File</dt>
                   <dd>
-                    <ul className="tag-list">
-                      {font.tags.map((tag) => (
-                        <li key={tag} className="tag-item">
-                          <span className="tag">{displayTag(tag)}</span>
-                        </li>
-                      ))}
-                    </ul>
+                    <a href={licenseFile.uri} target="_blank" rel="noopener noreferrer">
+                      {licenseFile.fileName}
+                    </a>
+                  </dd>
+                </>
+              )}
+              {readmeFile && (
+                <>
+                  <dt>Readme</dt>
+                  <dd>
+                    <a href={readmeFile.uri} target="_blank" rel="noopener noreferrer">
+                      {readmeFile.fileName}
+                    </a>
                   </dd>
                 </>
               )}

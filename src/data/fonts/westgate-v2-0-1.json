@@ -2,182 +2,446 @@
   "id": "westgate-v2-0-1",
   "name": "Westgate",
   "family": "Westgate",
-  "files": [
+  "variants": [
     {
+      "name": "Thin",
+      "weight": 100,
+      "style": "normal",
+      "files": [
+        {
+          "weight": 100,
+          "style": "normal",
+          "format": "otf",
+          "uri": "https://arweave.net/T6ACYEMltk0jMr5Aftb0FeRDvGs_TQR5BXRFrI714VQ",
+          "txId": "T6ACYEMltk0jMr5Aftb0FeRDvGs_TQR5BXRFrI714VQ",
+          "fileName": "Westgate-Thin.otf",
+          "weightName": "Regular",
+          "displayName": "Thin",
+          "metadataSource": "file"
+        },
+        {
+          "weight": 100,
+          "style": "normal",
+          "format": "woff",
+          "uri": "https://arweave.net/D6Th1kNEWzWJ7YBD9SPHkQElARUMKPK00Fqycn2rUJY",
+          "txId": "D6Th1kNEWzWJ7YBD9SPHkQElARUMKPK00Fqycn2rUJY",
+          "fileName": "Westgate-Thin.woff",
+          "weightName": "Regular",
+          "displayName": "Thin",
+          "metadataSource": "file"
+        },
+        {
+          "weight": 100,
+          "style": "normal",
+          "format": "woff2",
+          "uri": "https://arweave.net/1pXhf8pBl3blXx266M1QxC5TBMuw4HYQVllbMEorRmY",
+          "txId": "1pXhf8pBl3blXx266M1QxC5TBMuw4HYQVllbMEorRmY",
+          "fileName": "Westgate-Thin.woff2",
+          "displayName": "Thin",
+          "metadataSource": "filename"
+        }
+      ],
+      "preferredFile": {
+        "weight": 100,
+        "style": "normal",
+        "format": "woff2",
+        "uri": "https://arweave.net/1pXhf8pBl3blXx266M1QxC5TBMuw4HYQVllbMEorRmY",
+        "txId": "1pXhf8pBl3blXx266M1QxC5TBMuw4HYQVllbMEorRmY",
+        "fileName": "Westgate-Thin.woff2",
+        "displayName": "Thin",
+        "metadataSource": "filename"
+      }
+    },
+    {
+      "name": "Light",
+      "weight": 300,
+      "style": "normal",
+      "files": [
+        {
+          "weight": 300,
+          "style": "normal",
+          "format": "otf",
+          "uri": "https://arweave.net/M1QVsGmLjoDQig8n3vKplAZJkiDvhFtU_r0V7ZrUtGY",
+          "txId": "M1QVsGmLjoDQig8n3vKplAZJkiDvhFtU_r0V7ZrUtGY",
+          "fileName": "Westgate-Light.otf",
+          "weightName": "Regular",
+          "displayName": "Light",
+          "metadataSource": "file"
+        },
+        {
+          "weight": 300,
+          "style": "normal",
+          "format": "woff",
+          "uri": "https://arweave.net/_Q_pyx3HYbdZaYPGywBud9VYR2vWsiVxO1x9OZzW_v4",
+          "txId": "_Q_pyx3HYbdZaYPGywBud9VYR2vWsiVxO1x9OZzW_v4",
+          "fileName": "Westgate-Light.woff",
+          "weightName": "Regular",
+          "displayName": "Light",
+          "metadataSource": "file"
+        },
+        {
+          "weight": 300,
+          "style": "normal",
+          "format": "woff2",
+          "uri": "https://arweave.net/jM27T5I2jvnvcXU0FzM1zzepOslYiTNq5_Tv4f32qRY",
+          "txId": "jM27T5I2jvnvcXU0FzM1zzepOslYiTNq5_Tv4f32qRY",
+          "fileName": "Westgate-Light.woff2",
+          "displayName": "Light",
+          "metadataSource": "filename"
+        }
+      ],
+      "preferredFile": {
+        "weight": 300,
+        "style": "normal",
+        "format": "woff2",
+        "uri": "https://arweave.net/jM27T5I2jvnvcXU0FzM1zzepOslYiTNq5_Tv4f32qRY",
+        "txId": "jM27T5I2jvnvcXU0FzM1zzepOslYiTNq5_Tv4f32qRY",
+        "fileName": "Westgate-Light.woff2",
+        "displayName": "Light",
+        "metadataSource": "filename"
+      }
+    },
+    {
+      "name": "Regular",
+      "weight": 400,
+      "style": "normal",
+      "files": [
+        {
+          "weight": 400,
+          "style": "normal",
+          "format": "otf",
+          "uri": "https://arweave.net/_Zkh5_1fO1Heb55weP_cj37-1GTwwwUHS_a92odum34",
+          "txId": "_Zkh5_1fO1Heb55weP_cj37-1GTwwwUHS_a92odum34",
+          "fileName": "Westgate-Regular.otf",
+          "weightName": "Regular",
+          "displayName": "Regular",
+          "metadataSource": "file"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "format": "woff",
+          "uri": "https://arweave.net/JGRnBa1D6X7f5KzXtmlGUtD7bH5egl7DM4r1jDQHm_o",
+          "txId": "JGRnBa1D6X7f5KzXtmlGUtD7bH5egl7DM4r1jDQHm_o",
+          "fileName": "Westgate-Regular.woff",
+          "weightName": "Regular",
+          "displayName": "Regular",
+          "metadataSource": "file"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "format": "woff2",
+          "uri": "https://arweave.net/gEVp8E6oIm3VppkemM32Pl_7O1EKJ1E1PmhgKfCQg8w",
+          "txId": "gEVp8E6oIm3VppkemM32Pl_7O1EKJ1E1PmhgKfCQg8w",
+          "fileName": "Westgate-Regular.woff2",
+          "displayName": "Regular",
+          "metadataSource": "filename"
+        }
+      ],
+      "preferredFile": {
+        "weight": 400,
+        "style": "normal",
+        "format": "woff2",
+        "uri": "https://arweave.net/gEVp8E6oIm3VppkemM32Pl_7O1EKJ1E1PmhgKfCQg8w",
+        "txId": "gEVp8E6oIm3VppkemM32Pl_7O1EKJ1E1PmhgKfCQg8w",
+        "fileName": "Westgate-Regular.woff2",
+        "displayName": "Regular",
+        "metadataSource": "filename"
+      }
+    },
+    {
+      "name": "Semi Bold",
+      "weight": 600,
+      "style": "normal",
+      "files": [
+        {
+          "weight": 600,
+          "style": "normal",
+          "format": "otf",
+          "uri": "https://arweave.net/sx1DRAebysYiQKeobPHMdjiz2sYlQC4w_P3M6ylDSPg",
+          "txId": "sx1DRAebysYiQKeobPHMdjiz2sYlQC4w_P3M6ylDSPg",
+          "fileName": "Westgate-Semibold.otf",
+          "weightName": "Regular",
+          "displayName": "Semi Bold",
+          "metadataSource": "file"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "format": "woff",
+          "uri": "https://arweave.net/9NN6B0-OlJcgJbQF5YK_kBeewamIQc4qS--pwYmg_Wc",
+          "txId": "9NN6B0-OlJcgJbQF5YK_kBeewamIQc4qS--pwYmg_Wc",
+          "fileName": "Westgate-Semibold.woff",
+          "weightName": "Regular",
+          "displayName": "Semi Bold",
+          "metadataSource": "file"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "format": "woff2",
+          "uri": "https://arweave.net/giWmYe01fUuoQpD1SZ0cQrTYHR-3jZLbOdVw-_Bc-oU",
+          "txId": "giWmYe01fUuoQpD1SZ0cQrTYHR-3jZLbOdVw-_Bc-oU",
+          "fileName": "Westgate-Semibold.woff2",
+          "displayName": "Semi Bold",
+          "metadataSource": "filename"
+        }
+      ],
+      "preferredFile": {
+        "weight": 600,
+        "style": "normal",
+        "format": "woff2",
+        "uri": "https://arweave.net/giWmYe01fUuoQpD1SZ0cQrTYHR-3jZLbOdVw-_Bc-oU",
+        "txId": "giWmYe01fUuoQpD1SZ0cQrTYHR-3jZLbOdVw-_Bc-oU",
+        "fileName": "Westgate-Semibold.woff2",
+        "displayName": "Semi Bold",
+        "metadataSource": "filename"
+      }
+    },
+    {
+      "name": "Bold",
       "weight": 700,
       "style": "normal",
-      "format": "otf",
+      "files": [
+        {
+          "weight": 700,
+          "style": "normal",
+          "format": "otf",
+          "uri": "https://arweave.net/by2GfgNeYq7yg2ztAxdLiwOmQMn8XyMJ6o0zCS-gtGE",
+          "txId": "by2GfgNeYq7yg2ztAxdLiwOmQMn8XyMJ6o0zCS-gtGE",
+          "fileName": "Westgate-Bold.otf",
+          "weightName": "Regular",
+          "displayName": "Bold",
+          "metadataSource": "file"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "format": "woff",
+          "uri": "https://arweave.net/IjWBrEHTfSrEp_klpbIfJ8EoTUv2AzT117llkl3itoI",
+          "txId": "IjWBrEHTfSrEp_klpbIfJ8EoTUv2AzT117llkl3itoI",
+          "fileName": "Westgate-Bold.woff",
+          "weightName": "Regular",
+          "displayName": "Bold",
+          "metadataSource": "file"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "format": "woff2",
+          "uri": "https://arweave.net/Lxd7NgTcNV-6s2tBceSoHL_MHzu4-Qk4qfiiEjZgu8U",
+          "txId": "Lxd7NgTcNV-6s2tBceSoHL_MHzu4-Qk4qfiiEjZgu8U",
+          "fileName": "Westgate-Bold.woff2",
+          "displayName": "Bold",
+          "metadataSource": "filename"
+        }
+      ],
+      "preferredFile": {
+        "weight": 700,
+        "style": "normal",
+        "format": "woff2",
+        "uri": "https://arweave.net/Lxd7NgTcNV-6s2tBceSoHL_MHzu4-Qk4qfiiEjZgu8U",
+        "txId": "Lxd7NgTcNV-6s2tBceSoHL_MHzu4-Qk4qfiiEjZgu8U",
+        "fileName": "Westgate-Bold.woff2",
+        "displayName": "Bold",
+        "metadataSource": "filename"
+      }
+    }
+  ],
+  "bundle": [
+    {
+      "type": "font",
       "uri": "https://arweave.net/by2GfgNeYq7yg2ztAxdLiwOmQMn8XyMJ6o0zCS-gtGE",
       "txId": "by2GfgNeYq7yg2ztAxdLiwOmQMn8XyMJ6o0zCS-gtGE",
       "fileName": "Westgate-Bold.otf",
+      "format": "otf",
+      "mimeType": "font/opentype",
+      "weight": 700,
+      "style": "normal",
       "weightName": "Regular",
       "displayName": "Bold",
       "metadataSource": "file"
     },
     {
-      "weight": 700,
-      "style": "normal",
-      "format": "woff",
+      "type": "font",
       "uri": "https://arweave.net/IjWBrEHTfSrEp_klpbIfJ8EoTUv2AzT117llkl3itoI",
       "txId": "IjWBrEHTfSrEp_klpbIfJ8EoTUv2AzT117llkl3itoI",
       "fileName": "Westgate-Bold.woff",
+      "format": "woff",
+      "mimeType": "font/woff",
+      "weight": 700,
+      "style": "normal",
       "weightName": "Regular",
       "displayName": "Bold",
       "metadataSource": "file"
     },
     {
-      "weight": 700,
-      "style": "normal",
-      "format": "woff2",
+      "type": "font",
       "uri": "https://arweave.net/Lxd7NgTcNV-6s2tBceSoHL_MHzu4-Qk4qfiiEjZgu8U",
       "txId": "Lxd7NgTcNV-6s2tBceSoHL_MHzu4-Qk4qfiiEjZgu8U",
       "fileName": "Westgate-Bold.woff2",
+      "format": "woff2",
+      "mimeType": "font/woff2",
+      "weight": 700,
+      "style": "normal",
       "displayName": "Bold",
       "metadataSource": "filename"
     },
     {
-      "weight": 300,
-      "style": "normal",
-      "format": "otf",
+      "type": "font",
       "uri": "https://arweave.net/M1QVsGmLjoDQig8n3vKplAZJkiDvhFtU_r0V7ZrUtGY",
       "txId": "M1QVsGmLjoDQig8n3vKplAZJkiDvhFtU_r0V7ZrUtGY",
       "fileName": "Westgate-Light.otf",
+      "format": "otf",
+      "mimeType": "font/opentype",
+      "weight": 300,
+      "style": "normal",
       "weightName": "Regular",
       "displayName": "Light",
       "metadataSource": "file"
     },
     {
-      "weight": 300,
-      "style": "normal",
-      "format": "woff",
+      "type": "font",
       "uri": "https://arweave.net/_Q_pyx3HYbdZaYPGywBud9VYR2vWsiVxO1x9OZzW_v4",
       "txId": "_Q_pyx3HYbdZaYPGywBud9VYR2vWsiVxO1x9OZzW_v4",
       "fileName": "Westgate-Light.woff",
+      "format": "woff",
+      "mimeType": "font/woff",
+      "weight": 300,
+      "style": "normal",
       "weightName": "Regular",
       "displayName": "Light",
       "metadataSource": "file"
     },
     {
-      "weight": 300,
-      "style": "normal",
-      "format": "woff2",
+      "type": "font",
       "uri": "https://arweave.net/jM27T5I2jvnvcXU0FzM1zzepOslYiTNq5_Tv4f32qRY",
       "txId": "jM27T5I2jvnvcXU0FzM1zzepOslYiTNq5_Tv4f32qRY",
       "fileName": "Westgate-Light.woff2",
+      "format": "woff2",
+      "mimeType": "font/woff2",
+      "weight": 300,
+      "style": "normal",
       "displayName": "Light",
       "metadataSource": "filename"
     },
     {
-      "weight": 400,
-      "style": "normal",
-      "format": "otf",
+      "type": "font",
       "uri": "https://arweave.net/_Zkh5_1fO1Heb55weP_cj37-1GTwwwUHS_a92odum34",
       "txId": "_Zkh5_1fO1Heb55weP_cj37-1GTwwwUHS_a92odum34",
       "fileName": "Westgate-Regular.otf",
+      "format": "otf",
+      "mimeType": "font/opentype",
+      "weight": 400,
+      "style": "normal",
       "weightName": "Regular",
       "displayName": "Regular",
       "metadataSource": "file"
     },
     {
-      "weight": 400,
-      "style": "normal",
-      "format": "woff",
+      "type": "font",
       "uri": "https://arweave.net/JGRnBa1D6X7f5KzXtmlGUtD7bH5egl7DM4r1jDQHm_o",
       "txId": "JGRnBa1D6X7f5KzXtmlGUtD7bH5egl7DM4r1jDQHm_o",
       "fileName": "Westgate-Regular.woff",
+      "format": "woff",
+      "mimeType": "font/woff",
+      "weight": 400,
+      "style": "normal",
       "weightName": "Regular",
       "displayName": "Regular",
       "metadataSource": "file"
     },
     {
-      "weight": 400,
-      "style": "normal",
-      "format": "woff2",
+      "type": "font",
       "uri": "https://arweave.net/gEVp8E6oIm3VppkemM32Pl_7O1EKJ1E1PmhgKfCQg8w",
       "txId": "gEVp8E6oIm3VppkemM32Pl_7O1EKJ1E1PmhgKfCQg8w",
       "fileName": "Westgate-Regular.woff2",
+      "format": "woff2",
+      "mimeType": "font/woff2",
+      "weight": 400,
+      "style": "normal",
       "displayName": "Regular",
       "metadataSource": "filename"
     },
     {
-      "weight": 600,
-      "style": "normal",
-      "format": "otf",
+      "type": "font",
       "uri": "https://arweave.net/sx1DRAebysYiQKeobPHMdjiz2sYlQC4w_P3M6ylDSPg",
       "txId": "sx1DRAebysYiQKeobPHMdjiz2sYlQC4w_P3M6ylDSPg",
       "fileName": "Westgate-Semibold.otf",
+      "format": "otf",
+      "mimeType": "font/opentype",
+      "weight": 600,
+      "style": "normal",
       "weightName": "Regular",
       "displayName": "Semi Bold",
       "metadataSource": "file"
     },
     {
-      "weight": 600,
-      "style": "normal",
-      "format": "woff",
+      "type": "font",
       "uri": "https://arweave.net/9NN6B0-OlJcgJbQF5YK_kBeewamIQc4qS--pwYmg_Wc",
       "txId": "9NN6B0-OlJcgJbQF5YK_kBeewamIQc4qS--pwYmg_Wc",
       "fileName": "Westgate-Semibold.woff",
+      "format": "woff",
+      "mimeType": "font/woff",
+      "weight": 600,
+      "style": "normal",
       "weightName": "Regular",
       "displayName": "Semi Bold",
       "metadataSource": "file"
     },
     {
-      "weight": 600,
-      "style": "normal",
-      "format": "woff2",
+      "type": "font",
       "uri": "https://arweave.net/giWmYe01fUuoQpD1SZ0cQrTYHR-3jZLbOdVw-_Bc-oU",
       "txId": "giWmYe01fUuoQpD1SZ0cQrTYHR-3jZLbOdVw-_Bc-oU",
       "fileName": "Westgate-Semibold.woff2",
+      "format": "woff2",
+      "mimeType": "font/woff2",
+      "weight": 600,
+      "style": "normal",
       "displayName": "Semi Bold",
       "metadataSource": "filename"
     },
     {
-      "weight": 100,
-      "style": "normal",
-      "format": "otf",
+      "type": "font",
       "uri": "https://arweave.net/T6ACYEMltk0jMr5Aftb0FeRDvGs_TQR5BXRFrI714VQ",
       "txId": "T6ACYEMltk0jMr5Aftb0FeRDvGs_TQR5BXRFrI714VQ",
       "fileName": "Westgate-Thin.otf",
+      "format": "otf",
+      "mimeType": "font/opentype",
+      "weight": 100,
+      "style": "normal",
       "weightName": "Regular",
       "displayName": "Thin",
       "metadataSource": "file"
     },
     {
-      "weight": 100,
-      "style": "normal",
-      "format": "woff",
+      "type": "font",
       "uri": "https://arweave.net/D6Th1kNEWzWJ7YBD9SPHkQElARUMKPK00Fqycn2rUJY",
       "txId": "D6Th1kNEWzWJ7YBD9SPHkQElARUMKPK00Fqycn2rUJY",
       "fileName": "Westgate-Thin.woff",
+      "format": "woff",
+      "mimeType": "font/woff",
+      "weight": 100,
+      "style": "normal",
       "weightName": "Regular",
       "displayName": "Thin",
       "metadataSource": "file"
     },
     {
-      "weight": 100,
-      "style": "normal",
-      "format": "woff2",
+      "type": "font",
       "uri": "https://arweave.net/1pXhf8pBl3blXx266M1QxC5TBMuw4HYQVllbMEorRmY",
       "txId": "1pXhf8pBl3blXx266M1QxC5TBMuw4HYQVllbMEorRmY",
       "fileName": "Westgate-Thin.woff2",
+      "format": "woff2",
+      "mimeType": "font/woff2",
+      "weight": 100,
+      "style": "normal",
       "displayName": "Thin",
       "metadataSource": "filename"
     }
   ],
-  "weights": [
-    100,
-    300,
-    400,
-    600,
-    700
-  ],
-  "styles": [
-    "normal"
-  ],
-  "bundleUri": "https://arweave.net/yC1EOctCFRV40PGxTVVrDrhJ0t2binbsEUsblDEhKAg",
-  "bundleTxId": "yC1EOctCFRV40PGxTVVrDrhJ0t2binbsEUsblDEhKAg",
   "license": "OFL",
-  "tags": [],
   "uiSizeMult": 1.8,
   "uploadedAt": "2025-11-05T01:06:42.635Z",
   "indexedAt": "2025-11-05T01:06:42.636Z"

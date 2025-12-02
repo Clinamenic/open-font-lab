@@ -1,115 +1,115 @@
 {
-    "@context": [
-        "https://schema.org/",
-        "http://usefulinc.com/ns/doap#"
-    ],
-    "@type": "SoftwareApplication",
-    "name": "Open Font Lab",
-    "description": "Client-side web application for testing, downloading, and obtaining CSS snippets for hundreds of OFL licensed fonts",
+  "@context": [
+    "https://schema.org/",
+    "http://usefulinc.com/ns/doap#"
+  ],
+  "@type": "SoftwareApplication",
+  "name": "Open Font Lab",
+  "description": "Client-side web application for testing, downloading, and obtaining CSS snippets for hundreds of OFL licensed fonts",
+  "url": "https://github.com/clinamenic/open-font-lab",
+  "version": "0.2.0",
+  "dateCreated": "2025-01-01T00:00:00Z",
+  "dateModified": "2025-12-02T01:35:28.632Z",
+  "license": "https://opensource.org/licenses/MIT",
+  "programmingLanguage": [
+    "TypeScript",
+    "JavaScript"
+  ],
+  "runtimePlatform": "Web Browser",
+  "applicationCategory": "WebApplication",
+  "operatingSystem": "Any",
+  "author": {
+    "@type": "Person",
+    "name": "Spencer Saar Cavanaugh",
+    "email": "ssc@clinamenic.com",
+    "url": "https://www.clinamenic.com"
+  },
+  "maintainer": {
+    "@type": "Person",
+    "name": "Spencer Saar Cavanaugh",
+    "email": "ssc@clinamenic.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Clinamenic LLC",
+    "url": "https://www.clinamenic.com"
+  },
+  "repository": {
+    "@type": "SoftwareSourceCode",
     "url": "https://github.com/clinamenic/open-font-lab",
-    "version": "0.1.0",
-    "dateCreated": "2025-01-01T00:00:00Z",
-    "dateModified": "2025-11-05T00:26:30Z",
+    "programmingLanguage": "TypeScript",
     "license": "https://opensource.org/licenses/MIT",
-    "programmingLanguage": [
-        "TypeScript",
-        "JavaScript"
-    ],
-    "runtimePlatform": "Web Browser",
-    "applicationCategory": "WebApplication",
-    "operatingSystem": "Any",
-    "author": {
-        "@type": "Person",
-        "name": "Spencer Saar Cavanaugh",
-        "email": "ssc@clinamenic.com",
-        "url": "https://www.clinamenic.com"
+    "codeRepository": "https://github.com/clinamenic/open-font-lab"
+  },
+  "issueTracker": "https://github.com/clinamenic/open-font-lab/issues",
+  "homepage": "https://openfontlab.clinamenic.com",
+  "releaseNotes": "https://github.com/clinamenic/open-font-lab/blob/main/CHANGELOG.md",
+  "documentation": "https://github.com/clinamenic/open-font-lab/blob/main/README.md",
+  "keywords": [
+    "fonts",
+    "typography",
+    "OFL",
+    "open-font-license",
+    "web-fonts",
+    "css",
+    "arweave",
+    "permanent",
+    "client-side"
+  ],
+  "featureList": [
+    "Browse hundreds of OFL licensed fonts",
+    "Test fonts with customizable preview text",
+    "Download fonts directly from Arweave",
+    "Generate CSS snippets for easy integration",
+    "100% client-side operation",
+    "Permanent font storage on Arweave"
+  ],
+  "softwareRequirements": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Node.js",
+      "version": "18+"
     },
-    "maintainer": {
-        "@type": "Person",
-        "name": "Spencer Saar Cavanaugh",
-        "email": "ssc@clinamenic.com"
+    {
+      "@type": "SoftwareApplication",
+      "name": "npm",
+      "version": "8+"
+    }
+  ],
+  "deployments": [
+    {
+      "@type": "WebSite",
+      "version": "{{DEPLOYMENT_VERSION}}",
+      "url": "{{DEPLOYMENT_URL}}",
+      "transactionId": "{{ARWEAVE_TX_ID}}",
+      "arweaveUrl": "https://arweave.net/{{ARWEAVE_TX_ID}}",
+      "deploymentDate": "{{DEPLOYMENT_DATE}}",
+      "environment": "{{DEPLOYMENT_ENV}}",
+      "description": "Permanent deployment on Arweave permaweb",
+      "hostingProvider": "Arweave"
+    }
+  ],
+  "buildSystem": {
+    "@type": "SoftwareApplication",
+    "name": "Vite",
+    "version": "5.0+"
+  },
+  "dependencies": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "React",
+      "version": "18.2.0"
     },
-    "publisher": {
-        "@type": "Organization",
-        "name": "Clinamenic LLC",
-        "url": "https://www.clinamenic.com"
-    },
-    "repository": {
-        "@type": "SoftwareSourceCode",
-        "url": "https://github.com/clinamenic/open-font-lab",
-        "programmingLanguage": "TypeScript",
-        "license": "https://opensource.org/licenses/MIT",
-        "codeRepository": "https://github.com/clinamenic/open-font-lab"
-    },
-    "issueTracker": "https://github.com/clinamenic/open-font-lab/issues",
-    "homepage": "https://openfontlab.clinamenic.com",
-    "releaseNotes": "https://github.com/clinamenic/open-font-lab/blob/main/CHANGELOG.md",
-    "documentation": "https://github.com/clinamenic/open-font-lab/blob/main/README.md",
-    "keywords": [
-        "fonts",
-        "typography",
-        "OFL",
-        "open-font-license",
-        "web-fonts",
-        "css",
-        "arweave",
-        "permanent",
-        "client-side"
-    ],
-    "featureList": [
-        "Browse hundreds of OFL licensed fonts",
-        "Test fonts with customizable preview text",
-        "Download fonts directly from Arweave",
-        "Generate CSS snippets for easy integration",
-        "100% client-side operation",
-        "Permanent font storage on Arweave"
-    ],
-    "softwareRequirements": [
-        {
-            "@type": "SoftwareApplication",
-            "name": "Node.js",
-            "version": "18+"
-        },
-        {
-            "@type": "SoftwareApplication",
-            "name": "npm",
-            "version": "8+"
-        }
-    ],
-    "deployments": [
-        {
-            "@type": "WebSite",
-            "version": "{{DEPLOYMENT_VERSION}}",
-            "url": "{{DEPLOYMENT_URL}}",
-            "transactionId": "{{ARWEAVE_TX_ID}}",
-            "arweaveUrl": "https://arweave.net/{{ARWEAVE_TX_ID}}",
-            "deploymentDate": "{{DEPLOYMENT_DATE}}",
-            "environment": "{{DEPLOYMENT_ENV}}",
-            "description": "Permanent deployment on Arweave permaweb",
-            "hostingProvider": "Arweave"
-        }
-    ],
-    "buildSystem": {
-        "@type": "SoftwareApplication",
-        "name": "Vite",
-        "version": "5.0+"
-    },
-    "dependencies": [
-        {
-            "@type": "SoftwareApplication",
-            "name": "React",
-            "version": "18.2.0"
-        },
-        {
-            "@type": "SoftwareApplication",
-            "name": "TypeScript",
-            "version": "5.3+"
-        }
-    ],
-    "changelog": {
-        "@type": "WebPage",
-        "url": "https://github.com/clinamenic/open-font-lab/blob/main/CHANGELOG.md",
-        "description": "Project changelog with version history and commit details"
-    },
-    "backupHistory": []
+    {
+      "@type": "SoftwareApplication",
+      "name": "TypeScript",
+      "version": "5.3+"
+    }
+  ],
+  "changelog": {
+    "@type": "WebPage",
+    "url": "https://github.com/clinamenic/open-font-lab/blob/main/CHANGELOG.md",
+    "description": "Project changelog with version history and commit details"
+  },
+  "backupHistory": []
 }

@@ -1,9 +1,7 @@
-import React, { useState, useEffect, useMemo } from 'react';
-import type { FontRecord, FontManifestEntry, FontFile } from '../types/font';
+import { useState, useEffect, useMemo } from 'react';
+import type { FontRecord, FontManifestEntry, FontFile, FontVariant } from '../types/font';
 import { loadFont } from '../services/font-loader-service';
 import { loadFontFile } from '../services/font-loader';
-import { getBestFormatFiles } from '../utils/font-utils';
-import { createDisplayLabel } from '../utils/font-weight-mapper';
 
 interface FontCardProps {
   font: FontRecord | FontManifestEntry;
@@ -13,43 +11,54 @@ interface FontCardProps {
 }
 
 export function FontCard({ font, onClick, sampleText, fontSize = 16 }: FontCardProps) {
+  const isFullFont = 'variants' in font && 'bundle' in font;
   const [fullFont, setFullFont] = useState<FontRecord | null>(
-    'files' in font ? font : null
+    isFullFont ? (font as FontRecord) : null
   );
+  const [selectedVariant, setSelectedVariant] = useState<FontVariant | null>(null);
   const [selectedFile, setSelectedFile] = useState<FontFile | null>(null);
   const [loading, setLoading] = useState(false);
 
   // Load full font data if we only have manifest entry
   useEffect(() => {
-    if (!fullFont && 'id' in font && !('files' in font)) {
+    if (!fullFont && !isFullFont && 'id' in font) {
+      const fontId = (font as FontManifestEntry).id;
       setLoading(true);
-      loadFont(font.id)
+      loadFont(fontId)
         .then((loaded) => {
           setFullFont(loaded);
           setLoading(false);
         })
         .catch((error) => {
-          console.error(`Failed to load font ${font.id}:`, error);
+          console.error(`Failed to load font ${fontId}:`, error);
           setLoading(false);
         });
     }
-  }, [font, fullFont]);
+  }, [font, fullFont, isFullFont]);
 
-  // Get filtered files (best format per weight/style combo)
-  const filteredFiles = useMemo(() => {
+  // Get variants from full font
+  const variants = useMemo(() => {
     if (!fullFont) return [];
-    return getBestFormatFiles(fullFont.files);
+    return fullFont.variants;
   }, [fullFont]);
 
-  // Set initial selected file (regular 400 or first available)
+  // Set initial selected variant (regular 400 or first available)
   useEffect(() => {
-    if (filteredFiles.length > 0 && !selectedFile) {
-      const regularFile =
-        filteredFiles.find((f) => f.weight === 400 && f.style === 'normal') ||
-        filteredFiles[0];
-      setSelectedFile(regularFile);
+    if (variants.length > 0 && !selectedVariant) {
+      const regularVariant =
+        variants.find((v) => v.weight === 400 && v.style === 'normal') ||
+        variants[0];
+      setSelectedVariant(regularVariant);
     }
-  }, [filteredFiles, selectedFile]);
+  }, [variants, selectedVariant]);
+
+  // Set selected file from variant's preferred file
+  useEffect(() => {
+    if (selectedVariant) {
+      const file = selectedVariant.preferredFile || selectedVariant.files[0];
+      setSelectedFile(file);
+    }
+  }, [selectedVariant]);
 
   // Load the selected font file
   useEffect(() => {
@@ -60,19 +69,11 @@ export function FontCard({ font, onClick, sampleText, fontSize = 16 }: FontCardP
     }
   }, [selectedFile, fullFont]);
 
-  const handleStyleChange = (txId: string) => {
-    const file = filteredFiles.find((f) => f.txId === txId);
-    if (file) {
-      setSelectedFile(file);
+  const handleVariantChange = (variantName: string) => {
+    const variant = variants.find((v) => v.name === variantName);
+    if (variant) {
+      setSelectedVariant(variant);
     }
-  };
-
-  const getFontStyleLabel = (file: FontFile) => {
-    // Use displayName from metadata if available, otherwise generate it
-    if (file.displayName) {
-      return file.displayName;
-    }
-    return createDisplayLabel(file.weight, file.style);
   };
 
   // Calculate adjusted font size with UI multiplier
@@ -121,16 +122,16 @@ export function FontCard({ font, onClick, sampleText, fontSize = 16 }: FontCardP
           {fullFont.name}
         </h3>
         <div className="card-header-controls">
-          {filteredFiles.length > 0 && (
+          {variants.length > 0 && (
             <select
               className="form-select form-select-sm"
-              value={selectedFile?.txId || ''}
-              onChange={(e) => handleStyleChange(e.target.value)}
+              value={selectedVariant?.name || ''}
+              onChange={(e) => handleVariantChange(e.target.value)}
               onClick={(e) => e.stopPropagation()}
             >
-              {filteredFiles.map((file) => (
-                <option key={file.txId} value={file.txId}>
-                  {getFontStyleLabel(file)}
+              {variants.map((variant) => (
+                <option key={variant.name} value={variant.name}>
+                  {variant.name}
                 </option>
               ))}
             </select>
@@ -155,5 +156,6 @@ export function FontCard({ font, onClick, sampleText, fontSize = 16 }: FontCardP
     </article>
   );
 }
+
 
 
